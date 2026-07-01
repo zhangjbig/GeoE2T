@@ -1,0 +1,4 @@
+,PR_AUC,PR_AUC,PR_AUC,ROC_AUC,ROC_AUC,ROC_AUC,Best_F1,Best_F1,Best_F1,BalancedAcc_best,BalancedAcc_best,BalancedAcc_best,Recall_best,Recall_best,Recall_best,Precision_best,Precision_best,Precision_best
+,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+Model,,,,,,,,,,,,,,,,,,
+ProteinGraphTransformerV2,0.889050962326713,0.021173251409649586,10,0.9695600149890191,0.013973963738926058,10,0.8443357977269917,0.01466139698453043,10,0.9005680803475296,0.0125202307251058,10,0.8074541085521709,0.025076490656576404,10,0.8853395921378248,0.01548767119596906,10

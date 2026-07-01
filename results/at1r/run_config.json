@@ -1,0 +1,15 @@
+{
+  "pdb": "data/example/7f6g.pdb",
+  "model_path": "checkpoints/model.pth",
+  "hidden_dim": 96,
+  "threshold": 0.5,
+  "distance_threshold": 5.0,
+  "target_chains": "A",
+  "outdir": "results/at1r",
+  "device": "cuda",
+  "node_dim": 25,
+  "edge_dim": 5,
+  "target_chains_used": [
+    "A"
+  ]
+}
